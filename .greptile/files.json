@@ -46,11 +46,6 @@
       "scope": ["**/*.swift"]
     },
     {
-      "path": "CLAUDE.md",
-      "description": "Repo-local guidance for cmux Swift, SwiftUI, testing, shortcut, localization, and no-sleep policies.",
-      "scope": ["**/*.swift", "**/Package.swift", "GhosttyTabs.xcodeproj/**"]
-    },
-    {
       "path": "AGENTS.md",
       "description": "Repo-local guidance for cmux agents, Swift conventions, testing, shortcuts, localization, and no-sleep policies.",
       "scope": ["**/*.swift", "**/Package.swift", "GhosttyTabs.xcodeproj/**"]
