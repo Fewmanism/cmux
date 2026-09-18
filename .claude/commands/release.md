@@ -89,7 +89,7 @@ Prepare a new release for cmux. This command updates the changelog, bumps the ve
 **Exclude internal/developer changes:**
 - Setup scripts, build scripts, reload scripts
 - CI/workflow changes
-- Documentation updates (README, CONTRIBUTING, CLAUDE.md)
+- Documentation updates (README, CONTRIBUTING, AGENTS.md)
 - Test additions or fixes
 - Internal refactoring with no user-visible effect
 - Dependency updates (unless they fix a user-facing bug)
