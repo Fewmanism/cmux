@@ -34,6 +34,6 @@ Get the current branch ready: update all submodules to their latest remote main,
 
 ## Notes
 
-- Never commit a submodule pointer in the parent repo unless the submodule commit is reachable from the submodule's remote main (per CLAUDE.md pitfall about orphaned commits)
+- Never commit a submodule pointer in the parent repo unless the submodule commit is reachable from the submodule's remote main (per AGENTS.md pitfall about orphaned commits)
 - If no submodules need updating and main has no new commits, just say "Already up to date"
 - If on main already, skip step 3
